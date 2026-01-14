@@ -1,0 +1,10 @@
+Month,Metric,Change,Severity,Business_Impact,Likely_Causes,Suggested_Actions
+2024-03,Customer_Churn,0.5,Low,Retention risk that can drive future revenue decline.,"Pricing, seasonality, product issues, channel mix, operational changes.","Investigate drivers, validate data, propose mitigation plan."
+2024-03,New_Customers,-12.5,Medium,Pipeline risk and weaker growth momentum.,"Pricing, seasonality, product issues, channel mix, operational changes.","Investigate drivers, validate data, propose mitigation plan."
+2024-06,Revenue,-10.16,Medium,Potential topline slowdown affecting forecast and cash planning.,"Pricing, seasonality, product issues, channel mix, operational changes.","Investigate drivers, validate data, propose mitigation plan."
+2024-06,Customer_Churn,0.6,Medium,Retention risk that can drive future revenue decline.,"Pricing, seasonality, product issues, channel mix, operational changes.","Investigate drivers, validate data, propose mitigation plan."
+2024-06,New_Customers,-22.45,High,Pipeline risk and weaker growth momentum.,"Pricing, seasonality, product issues, channel mix, operational changes.","Investigate drivers, validate data, propose mitigation plan."
+2024-08,New_Customers,-11.32,Medium,Pipeline risk and weaker growth momentum.,"Pricing, seasonality, product issues, channel mix, operational changes.","Investigate drivers, validate data, propose mitigation plan."
+2024-09,New_Customers,-12.77,Medium,Pipeline risk and weaker growth momentum.,"Pricing, seasonality, product issues, channel mix, operational changes.","Investigate drivers, validate data, propose mitigation plan."
+2024-11,Customer_Churn,0.6,Medium,Retention risk that can drive future revenue decline.,"Pricing, seasonality, product issues, channel mix, operational changes.","Investigate drivers, validate data, propose mitigation plan."
+2024-11,New_Customers,-16.36,High,Pipeline risk and weaker growth momentum.,"Pricing, seasonality, product issues, channel mix, operational changes.","Investigate drivers, validate data, propose mitigation plan."
